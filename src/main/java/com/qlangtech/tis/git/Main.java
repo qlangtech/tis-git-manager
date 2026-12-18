@@ -12,7 +12,7 @@ import static com.qlangtech.tis.git.TisRepo.$;
  * @create: 2022-10-20 09:29
  **/
 public class Main {
-
+ //
     static final TisRepo[] tisRelsRepo = new TisRepo[]{
             $("qlangtech/tis", RepoLocalDir.$("/Users/mozhenghua/j2ee_solution/project/tis-solr"), RepoSync.Revions).shallExtractIssues()
             , $("qlangtech/plugins", RepoLocalDir.$("/Users/mozhenghua/j2ee_solution/project/plugins"), RepoSync.Revions)
@@ -24,6 +24,7 @@ public class Main {
             , $("qlangtech/tis-archetype-plugin", RepoLocalDir.$("/opt/misc/tis-archetype-plugin"), RepoSync.Revions)
             , $("qlangtech/tis-ansible", RepoLocalDir.$("/opt/misc/tis-ansible"), RepoSync.AnsiblePOM)
             , $("qlangtech/tis-git-manager", RepoLocalDir.$("/opt/misc/tis-git-manager"), RepoSync.JustCommitPush)
+            , $("qlangtech/tis-e2e-test", RepoLocalDir.$("/opt/misc/tis-e2e-test"), RepoSync.Revions)
             , $("qlangtech/update-center2", RepoLocalDir.$("/opt/misc/update-center2"), RepoSync.Revions)
             , $("qlangtech/DataX", RepoLocalDir.$("/opt/misc/DataX"), RepoSync.Revions)
             // , $("qlangtech/tis-git-manager")
